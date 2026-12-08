@@ -1,118 +1,75 @@
-<h1 align="center">Hey, I'm Aayam Sinha 👋</h1>
+<h1 align="center">Hi, I'm Aayam Sinha 👋</h1>
 
 <p align="center">
-  <b>Full Stack Developer</b> based in New Delhi, building and shipping web apps.<br/>
-  Actively seeking SDE · Full Stack · Backend opportunities
+  Full-stack developer in New Delhi building with TypeScript, Next.js, Node.js and PostgreSQL.<br/>
+  Open to <b>SDE · Full Stack · Backend</b> roles.
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/aayam-sinha/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=flat-square&logo=linkedin" alt="LinkedIn"/></a>
-  <a href="mailto:sinhaaayam12@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-ea4335?style=flat-square&logo=gmail" alt="Email"/></a>
-  <a href="https://github.com/Thryyve"><img src="https://img.shields.io/badge/GitHub-Thryyve-181717?style=flat-square&logo=github" alt="GitHub"/></a>
-  <img src="https://komarev.com/ghpvc/?username=Thryyve&style=flat-square&color=6e40c9" alt="Profile views"/>
+  <a href="https://www.linkedin.com/in/aayam-sinha/"><img src="https://img.shields.io/badge/LinkedIn-aayam--sinha-0a66c2?style=flat-square&logo=linkedin" alt="LinkedIn"/></a>
+  <a href="mailto:sinhaaayam12@gmail.com"><img src="https://img.shields.io/badge/Email-sinhaaayam12%40gmail.com-ea4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
 ---
 
-## About me
+## About
 
-I'm a Full Stack Developer who takes projects from idea to deployed product — from database schema design to working, shipped applications. I care about clean architecture, real authentication flows, and writing
-code that holds up in production.
+I build web apps end to end: schema design, REST APIs, authentication, payments, real-time features and deployment. All three projects below are live, and each repo includes an architecture diagram, an API reference, and an **Engineering Trade-offs & Roadmap** section that documents known limitations and what I'd improve next.
 
-- 🔭 Currently building: AI-powered SaaS tools and real-time collaboration apps
-- 🌱 Exploring: system design, distributed systems, and backend scalability
-- 💬 Ask me about: Next.js, Node.js, PostgreSQL, REST API design, Socket.io
-- 📫 Reach me: sinhaaayam12@gmail.com
-- ⚡ Fun fact: I am a code archaeologist — I dig through old code and regret it.
+- 🔨 **Working on:** tightening authorization and adding automated tests across my projects
+- 📚 **Learning:** system design and testing with Vitest and Playwright
+- 💬 **Ask me about:** Next.js App Router, Prisma + PostgreSQL, Socket.io, auth flows
+
+---
+
+## 🚀 Featured projects
+
+### [Hudo](https://github.com/Thryyve/hudo) · Real-time collaborative Kanban
+
+Trello-style task manager where teammates see each other's changes live.
+
+- Split into two services, Next.js on Vercel for the UI and REST API and a standalone Socket.io server on Render, because serverless functions can't hold long-lived WebSocket connections
+- Board-scoped socket rooms with Zod-validated payloads, plus drag-and-drop across lists with optimistic UI updates
+- GitHub and Google OAuth (Auth.js v5, database sessions) with workspace roles: Owner, Admin, Member
+
+`Next.js 16` `TypeScript` `Socket.io` `PostgreSQL` `Prisma` `Auth.js` `Zod` `dnd-kit`
+
+**[Live demo](https://hudo.vercel.app)** · **[Code](https://github.com/Thryyve/hudo)**
+
+### [ResumeIQ](https://github.com/Thryyve/resumeiq) · AI resume analyzer SaaS
+
+Paste a resume and a job description to get a match score, a skill-gap report and ATS keywords.
+
+- LLM output (via OpenRouter) parsed against a strict JSON contract; malformed responses fail safely without using up a credit
+- Freemium credit system with a ₹499 Pro upgrade through Razorpay, verified server-side with HMAC-SHA256
+- Layered route protection and user-scoped queries to prevent IDOR, plus an admin panel for usage and revenue
+
+`Next.js 16` `TypeScript` `PostgreSQL` `Prisma` `NextAuth.js` `Razorpay` `Recharts`
+
+**[Live demo](https://resumeiq-phi.vercel.app)** · **[Code](https://github.com/Thryyve/resumeiq)**
+
+### [HireFlow](https://github.com/Thryyve/hireflow) · Job board with ATS pipeline
+
+Companies post jobs and manage applicants; candidates search, apply and track their status.
+
+- Four-stage hiring pipeline (applied → reviewed → shortlisted → rejected) with duplicate-application protection
+- JWT auth with role middleware and ownership checks, so companies can only edit their own postings and applicants
+- React frontend on Vercel and Express API on Render, with CORS locked to the deployed origin
+
+`React` `Node.js` `Express` `MongoDB` `Mongoose` `JWT` `Tailwind CSS`
+
+**[Live demo](https://job-portal-six-opal.vercel.app)** · **[Code](https://github.com/Thryyve/hireflow)**
 
 ---
 
 ## 🛠️ Tech stack
 
-**Languages**
-
-![C](https://img.shields.io/badge/C-00599c?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599c?style=flat-square&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white)
-
-**Frontend**
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/React-61dafb?style=flat-square&logo=react&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06b6d4?style=flat-square&logo=tailwindcss&logoColor=white)
-![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logoColor=white)
-
-**Backend**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST%20APIs-ff6f00?style=flat-square)
-![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socket.io&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
-
-**Databases & ORM**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47a248?style=flat-square&logo=mongodb&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2d3748?style=flat-square&logo=prisma&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ecf8e?style=flat-square&logo=supabase&logoColor=white)
-
-**DevOps & Tools**
-
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46e3b7?style=flat-square&logo=render&logoColor=black)
-![Git](https://img.shields.io/badge/Git-f05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Zod](https://img.shields.io/badge/Zod-3e67b1?style=flat-square)
+**Languages:** TypeScript, JavaScript, C++, C  
+**Frontend:** React, Next.js (App Router), Tailwind CSS, shadcn/ui  
+**Backend:** Node.js, Express, REST APIs, Socket.io, Auth.js / NextAuth, JWT  
+**Data:** PostgreSQL, MongoDB, Prisma, Mongoose, Supabase  
+**Tools:** Git, Zod, Vercel, Render
 
 ---
 
-## 🚀 Featured Projects
-
-### 🧠 [ResumeIQ](https://github.com/Thryyve/resumeiq) — AI Resume Analyzer SaaS
-> Paste your resume and job description → get an instant match score, skill gap report, and ATS keywords
-
-Built a full SaaS with a **credit system** (free: 3 analyses, Pro: unlimited via ₹499 Razorpay payment), **JWT auth** with role separation (user/admin), and an **admin panel** tracking platform-wide revenue and usage. AI analysis is powered by OpenRouter and returns structured JSON — score, strengths, gaps, and keyword suggestions. Dashboard includes a Recharts trend chart for match score history.
-
-`Next.js 14` · `TypeScript` · `PostgreSQL` · `Prisma` · `Supabase` · `NextAuth.js` · `OpenRouter API` · `Razorpay` · `Tailwind CSS`
-
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-resumeiq--phi.vercel.app-000?style=flat-square&logo=vercel)](https://resumeiq-phi.vercel.app)
-[![Repo](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/Thryyve/resumeiq)
-
----
-
-### 📋 [Hudo](https://github.com/Thryyve/hudo) — Real-time Collaborative Kanban
-> Team task manager with live drag-and-drop boards, workspace roles, and cross-client sync
-
-Architected a **two-server deployment** — Next.js on Vercel and a standalone Socket.io server on Render — with board-scoped rooms for targeted real-time events. Implemented `@dnd-kit` for drag-and-drop with cross-list card moves, **OAuth via Auth.js v5** (GitHub + Google) with Prisma-backed sessions, and a full RBAC system (Owner / Admin / Member) with invite-by-email. All socket payloads validated with Zod 4.
-
-`Next.js 16` · `React 19` · `TypeScript` · `Socket.io` · `PostgreSQL` · `Prisma` · `Auth.js v5` · `dnd-kit` · `Zod` · `shadcn/ui`
-
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-hudo.vercel.app-000?style=flat-square&logo=vercel)](https://hudo.vercel.app)
-[![Repo](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/Thryyve/hudo)
-
----
-
-### 💼 [HireFlow](https://github.com/Thryyve/hireflow) — Full-Stack Job Portal with ATS
-> Job board where companies post roles and candidates apply — with a full ATS status pipeline
-
-Built a **role-based system** separating company and candidate flows — companies post jobs, review applicants, and move them through a pipeline (`applied → reviewed → shortlisted → rejected`); candidates browse, apply, and track status live. Custom JWT middleware enforces role checks on every protected route. Separated frontend (Vercel) and backend (Render) with a clean Express REST API and Mongoose models.
-
-`React 19` · `Node.js` · `Express` · `MongoDB Atlas` · `Mongoose` · `JWT` · `bcryptjs` · `Tailwind CSS`
-
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-job--portal--six--opal.vercel.app-000?style=flat-square&logo=vercel)](https://job-portal-six-opal.vercel.app)
-[![Repo](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/Thryyve/hireflow)
-
----
-
-## 📬 Get In Touch
-
-I'm actively looking for full-time roles — SDE, Full Stack Engineer, or Backend Engineer. I'm comfortable with the full product lifecycle: schema design, API development, auth, payments, real-time systems, and deployment.
-
-> 💬 If you're hiring or just want to talk tech — let's connect.
-
-<p>
-  <a href="https://www.linkedin.com/in/aayam-sinha/"><img src="https://img.shields.io/badge/LinkedIn-Aayam%20Sinha-0a66c2?style=flat-square&logo=linkedin" alt="LinkedIn"/></a>
-  <a href="mailto:sinhaaayam12@gmail.com"><img src="https://img.shields.io/badge/Email-sinhaaayam12@gmail.com-ea4335?style=flat-square&logo=gmail" alt="Email"/></a>
-</p>
+<p align="center">If you're hiring or want to talk about any of these projects, reach me on <a href="https://www.linkedin.com/in/aayam-sinha/">LinkedIn</a> or at <a href="mailto:sinhaaayam12@gmail.com">sinhaaayam12@gmail.com</a>.</p>
